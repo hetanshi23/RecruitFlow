@@ -1,0 +1,32 @@
+{
+  "valid": {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1234567890",
+    "resumePath": "path/to/resume.pdf"
+  },
+  "invalid": {
+    "missingFields": {
+      "email": "missing@example.com"
+    },
+    "invalidEmail": {
+      "name": "Jane Doe",
+      "email": "invalid-email",
+      "phone": "+1234567890"
+    }
+  },
+  "duplicate": {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1234567890",
+    "resumePath": "path/to/resume.pdf"
+  },
+  "edge": {
+    "maxLength": {
+      "name": "A very long name that exceeds normal length but is still valid for testing purposes",
+      "email": "verylongemailaddress@exampledomain.com",
+      "phone": "+12345678901234567890",
+      "resumePath": "path/to/large-resume.pdf"
+    }
+  }
+}

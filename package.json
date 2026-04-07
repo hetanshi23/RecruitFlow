@@ -1,0 +1,23 @@
+{
+  "name": "recruitflow",
+  "version": "1.0.0",
+  "description": "This framework uses Playwright with JavaScript/TypeScript and follows the Page Object Model (POM) design pattern for scalable and maintainable automation testing.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.59.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
+}
